@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Morgan Yashchenko",
     "section": "",
-    "text": "Welcome to my research profile website. I’m a student in the Intro to Reproducible Data Analysis Using R course.\n\n\nName: Morgan Yashchenko (yuh-SHEN-koh) Institution: University of Oklahoma Health Campus Research Interests: T cells and neutrophils in Polycystic Kidney Disease Email: morgan-yashchenko@ou.edu\n\n\n\nI’m interested in understanding how immune cells and inflammation promote rapidly progressing Polycystic Kidney Disease. Through this course, I’ve learned how to:\n\n\nUse R for data analysis\n\n\nCreate reproducible research workflows\n\n\nBuild websites to share my work\n\n\nManage my research projects with Git and GitHub\n\n\n\n\n\nThis site showcases my research and projects. Check out my Projects page to see my final report and other work!\nAs my research progresses, I’ll continue adding:\n\n\nPublications\n\n\nConference posters\n\n\nNew analyses and projects\n\n\nAchievements and awards\n\n\n\nKeep exploring! Navigate using the menu above."
+    "text": "I am a Ph.D. candidate at the University of Oklahoma Health Sciences Center, where I study the immune mechanisms contributing to kidney injury and disease progression in autosomal dominant polycystic kidney disease (ADPKD).\nMy research focuses on understanding how immune cells and their interactions influence the progression of kidney disease, with particular interest in adaptive immunity, T- and B-cell biology, and inflammatory signaling.\nI am interested in bridging immunology and kidney biology to better understand the cellular mechanisms underlying tissue injury and progressive disease.\n\n\n\nMy research interests center on the intersection of immunology, inflammation, and kidney disease.\n\nAdaptive immunity: Understanding how T and B lymphocytes contribute to tissue injury and disease progression.\nB-cell biology and humoral immunity: Investigating how B cells and antibody-mediated responses influence kidney pathology.\nKidney injury and disease progression: Exploring how acute kidney injury accelerates cystic disease progression in ADPKD.\nImmune cell interactions: Understanding how immune populations communicate with one another and with resident kidney cells to influence disease outcomes.\n\n\n\n\n\n\n\nAutosomal dominant polycystic kidney disease is a genetic disorder characterized by progressive kidney cyst formation and loss of renal function. Although the genetic basis of ADPKD is well established, the mechanisms that contribute to differences in disease progression remain incompletely understood.\nMy research investigates how acute kidney injury influences cystic disease progression, with an emphasis on the contribution of immune responses to this process.\nI am particularly interested in understanding how adaptive immune populations, including T and B cells and their interactions with other immune cells, contribute to inflammatory signaling and progressive kidney pathology.\n\n\n\n\n\nI use experimental models of kidney disease and injury to investigate immune-mediated mechanisms of pathology.\nMy research experience includes:\n\nMouse models of polycystic kidney disease and acute kidney injury\nMulticolor flow cytometry and immune cell phenotyping\nImmunohistochemistry and immunofluorescence\nHistological assessment of kidney injury, cystic disease, and fibrosis\nMolecular and cellular approaches to studying inflammatory signaling\nData analysis and visualization using R\n\nI am also interested in reproducible research practices and computational approaches that help integrate experimental findings and generate new biological questions.\n\n\n\n\nI am passionate about developing as an independent scientist and contributing to a broader understanding of how immune responses influence organ injury and chronic disease.\nI value scientific collaboration, interdisciplinary research, and opportunities to connect fundamental immunology with clinically relevant questions in kidney disease.\n\n\n\n\nExplore the Projects page for selected research projects, data analyses, and scientific work.\nAdditional sections of this website will highlight my publications, presentations, and academic accomplishments as my research career progresses."
   },
   {
     "objectID": "index.html#about-me",
@@ -137,6 +137,104 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here are my research projects and work:\n\nFinal Report\nMy final project for CELL 6351 - Intro to Reproducible Data Analysis Using R.\nView Final Report →\n\n\n\nInterferon gamma\nInterferon gamma inflammation drives rapidly progressing Polycystic Kidney Disease\nView Interferon gamma →"
+    "text": "Interferon gamma’s role in injury-accelerated PKD\nInterferon gamma inflammation drives rapidly progressing Polycystic Kidney Disease\nView Interferon gamma’s role… →\n\n\nInjury does not accelerate in well-established cystic disease\nDevelopment of immune checkpoint expression by resident myeloid cells near cystic epithelium prevents the inflammatory responses necessary to accelerate disease after kidney injury\nView Injury does not accelerate… →"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Morgan Yashchenko",
+    "section": "",
+    "text": "My research interests center on the intersection of immunology, inflammation, and kidney disease.\n\nAdaptive immunity: Understanding how T and B lymphocytes contribute to tissue injury and disease progression.\nB-cell biology and humoral immunity: Investigating how B cells and antibody-mediated responses influence kidney pathology.\nKidney injury and disease progression: Exploring how acute kidney injury accelerates cystic disease progression in ADPKD.\nImmune cell interactions: Understanding how immune populations communicate with one another and with resident kidney cells to influence disease outcomes."
+  },
+  {
+    "objectID": "index.html#research-focus",
+    "href": "index.html#research-focus",
+    "title": "Morgan Yashchenko",
+    "section": "",
+    "text": "Autosomal dominant polycystic kidney disease is a genetic disorder characterized by progressive kidney cyst formation and loss of renal function. Although the genetic basis of ADPKD is well established, the mechanisms that contribute to differences in disease progression remain incompletely understood.\nMy research investigates how acute kidney injury influences cystic disease progression, with an emphasis on the contribution of immune responses to this process.\nI am particularly interested in understanding how adaptive immune populations, including T and B cells and their interactions with other immune cells, contribute to inflammatory signaling and progressive kidney pathology."
+  },
+  {
+    "objectID": "index.html#scientific-approach",
+    "href": "index.html#scientific-approach",
+    "title": "Morgan Yashchenko",
+    "section": "",
+    "text": "I use experimental models of kidney disease and injury to investigate immune-mediated mechanisms of pathology.\nMy research experience includes:\n\nMouse models of polycystic kidney disease and acute kidney injury\nMulticolor flow cytometry and immune cell phenotyping\nImmunohistochemistry and immunofluorescence\nHistological assessment of kidney injury, cystic disease, and fibrosis\nMolecular and cellular approaches to studying inflammatory signaling\nData analysis and visualization using R\n\nI am also interested in reproducible research practices and computational approaches that help integrate experimental findings and generate new biological questions."
+  },
+  {
+    "objectID": "index.html#beyond-the-bench",
+    "href": "index.html#beyond-the-bench",
+    "title": "Morgan Yashchenko",
+    "section": "",
+    "text": "I am passionate about developing as an independent scientist and contributing to a broader understanding of how immune responses influence organ injury and chronic disease.\nI value scientific collaboration, interdisciplinary research, and opportunities to connect fundamental immunology with clinically relevant questions in kidney disease."
+  },
+  {
+    "objectID": "index.html#explore-my-work",
+    "href": "index.html#explore-my-work",
+    "title": "Morgan Yashchenko",
+    "section": "",
+    "text": "Explore the Projects page for selected research projects, data analyses, and scientific work.\nAdditional sections of this website will highlight my publications, presentations, and academic accomplishments as my research career progresses."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download Full CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#research-profile",
+    "href": "cv.html#research-profile",
+    "title": "Curriculum Vitae",
+    "section": "Research Profile",
+    "text": "Research Profile\nI am a Ph.D. candidate in the Department of Microbiology & Immunology at the University of Oklahoma Health Sciences Center. My research investigates the immune mechanisms underlying kidney injury and disease progression in autosomal dominant polycystic kidney disease (ADPKD).\nMy work focuses on understanding how innate and adaptive immune responses contribute to renal inflammation, fibrosis, and cystic disease progression, with current interests in B-cell biology and humoral immunity. My broader research interests include kidney immunology, inflammatory signaling, and the interactions between immune cells and renal tissue."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nUniversity of Oklahoma Health Sciences Center\nPh.D. Candidate, Microbiology & Immunology | August 2022–Present\nUniversity of Oklahoma\nB.S., Microbiology | 2017–2021\nOklahoma City Community College\nCertificate of Mastery, Biotechnology | 2016–2017\nA.S., Biology | 2014–2016"
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "Curriculum Vitae",
+    "section": "Research Experience",
+    "text": "Research Experience\nGraduate Research Assistant / Ph.D. Candidate\nZimmerman Laboratory, University of Oklahoma Health Sciences Center\nNovember 2022–Present\n\nInvestigate immune-mediated mechanisms contributing to injury-accelerated progression of ADPKD.\nCharacterize innate and adaptive immune populations in experimental models of kidney injury and cystic kidney disease.\nInvestigate the contributions of cytokine signaling and lymphocyte-mediated immune responses to renal inflammation and disease progression.\nEvaluate kidney injury, cystic disease severity, renal function, and fibrosis using immunological, histological, and molecular approaches.\nInvestigate the role of B cells and humoral immunity in kidney disease.\n\nGraduate Research Assistant\nGorman Laboratory, Oklahoma Medical Research Foundation\nSeptember 2022–October 2022\nGraduate Research Assistant\nDalebroux Laboratory, University of Oklahoma Health Sciences Center\nAugust 2022–September 2022"
+  },
+  {
+    "objectID": "cv.html#selected-publications",
+    "href": "cv.html#selected-publications",
+    "title": "Curriculum Vitae",
+    "section": "Selected Publications",
+    "text": "Selected Publications\n\nYashchenko, A., Bland, S. J., Song, C. J., Ahmed, U., Darby, I. G., Cordova, A. M., Smith, M. E., et al. (2023). Cx3cr1 controls kidney resident macrophage heterogeneity. Frontiers in Immunology.\nMaryam, B., Smith, M. E., Miller, S. J., Natarajan, H., Zimmerman, K. A. (2024). Macrophage ontogeny, phenotype, and function in ischemia reperfusion-induced injury and repair. Kidney360.\nCo-first author.\nMiller, S., Gonzalez, N. M., Smith, M. E., Croyle, M. J., Yoder, B. K., Zimmerman, K. A. (2024). T-cell expressed Ift88 is required for proper thymocyte differentiation in mice. Physiological Reports.\nMiller, S. J., Zhong, H., Wu, W., Cordova, A. M., Yashchenko, M. E., et al. (2026). A cross model single-cell atlas reveals conserved involvement of osteopontin in polycystic kidney disease. JCI Insight."
+  },
+  {
+    "objectID": "cv.html#selected-presentations",
+    "href": "cv.html#selected-presentations",
+    "title": "Curriculum Vitae",
+    "section": "Selected Presentations",
+    "text": "Selected Presentations\nOral Presentations\n\nSmith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2023). The role of interferon-gamma in injury accelerated cystic kidney disease. PKD Research Resource Consortium.\nSmith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2025). The role of interferon-gamma in injury accelerated cystic kidney disease. OUHSC GREAT Symposium.\nSmith, M. (2025). Role of interferon-gamma in injury accelerated cystic kidney disease. OUHSC Microbiology & Immunology Spring Student Seminar Symposium.\n\nPoster Presentations\n\nSmith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2023). The role of interferon-gamma in injury accelerated cystic kidney disease. ASN Kidney Week.\nSmith, M., Hopp, K., Zimmerman, K. (2024). Exploring the role of interferon-gamma in injury accelerated cystic kidney disease. ASN Kidney Week.\nSmith, M., Hopp, K., Zimmerman, K. (2025). Interferon-gamma drives rapidly progressing cystic kidney disease. ASN Kidney Week.\nYashchenko, M., Zimmerman, K. (2026). IFNγ drives Th17 and Neutrophil Responses and Promotes Rapid Polycystic Kidney Disease Progression. AAI Annual Meeting."
+  },
+  {
+    "objectID": "cv.html#funding-and-awards",
+    "href": "cv.html#funding-and-awards",
+    "title": "Curriculum Vitae",
+    "section": "Funding and Awards",
+    "text": "Funding and Awards\n\n2026–2028 — NIH/NIDDK F31 Predoctoral Fellowship.\n2025 — ASN Kidney STARS Award.\n2025 — ASN Kidney TREKS Award.\n2025 — Graduate College Dean’s Award for Translational Research.\n2025 — Joseph J. Ferretti Career Development Scholarship.\n2024 — ASN Kidney STARS Award."
+  },
+  {
+    "objectID": "cv.html#teaching-and-professional-service",
+    "href": "cv.html#teaching-and-professional-service",
+    "title": "Curriculum Vitae",
+    "section": "Teaching and Professional Service",
+    "text": "Teaching and Professional Service\n\nGuest Lecturer, SURP Program — How to Write an Abstract | 2025.\nGuest Lecturer, OUHSC PREP Program — Flow Cytometry and FACS Sorting | 2025.\nTeaching Assistant, Introduction to Microbiology Laboratory, University of Oklahoma | 2022.\nTeaching Assistant, Cadaver Anatomy, Oklahoma City Community College | 2021.\nSenior Biology Lab Assistant, Oklahoma City Community College | 2021–2022.\nProfessional Development Chair, Department of Microbiology & Immunology | 2024.\nStudent Representative, Department of Microbiology & Immunology | 2025.\nSocial Chair, Graduate Student Association | 2025.\nMember, Research and Graduate Affairs Committee | 2026.\nJudge, Summer Undergraduate Research Program Poster Competition | 2023, 2024, 2025, 2026."
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nImmunological techniques: Flow cytometry, FACS sorting, immunofluorescence, ELISA.\nAnimal research: Mouse models, kidney injury models, mouse survival surgery.\nHistology and imaging: OCT embedding, paraffin sectioning, cryosectioning of OCT-embedded tissue, hematoxylin and eosin (H&E) staining, Picrosirius Red staining, microscopy, image acquisition, and quantitative image analysis using ImageJ.\nData analysis: R, FlowJo, ImageJ, Graphpad Prism\nMolecular biology and transcriptomics DNA and RNA extraction, polymerase chain reaction (PCR), quantitative PCR (qPCR), single-cell RNA sequencing dataset analysis and interpretation."
   }
 ]

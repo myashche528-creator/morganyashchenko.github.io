@@ -1,3 +1,4 @@
+
 ---
 title: "Morgan Yashchenko"
 toc: false
@@ -5,52 +6,81 @@ image: "photo_of_self.JPG"
 about:
   template: jolla
   links:
-  - text: github <i class="bi bi-github"></i>
-    href: https://github.com/myashche528-creator
-  - text: email <i class="bi bi-envelope"></i>
-    href: mailto:morgan-yashchenko@ou.edu
-  - text: orcid <i class="bi bi-person-square"></i>
-    href: https://orcid.org/0009-0002-6582-8645
-  
+    - text: GitHub
+      icon: github
+      href: https://github.com/myashche528-creator
+    - text: Email
+      icon: envelope
+      href: mailto:morgan-yashchenko@ou.edu
+    - text: ORCID
+      icon: person-badge
+      href: https://orcid.org/0009-0002-6582-8645
 ---
 
 ::: {.columnpage}
 
-# Hello! <i class="bi bi-emoji-laughing"></i>
+# Understanding how immune responses shape tissue injury and disease
 
-Welcome to my research profile website. I'm a student in the Intro to Reproducible Data Analysis Using R course.
+I am a Ph.D. candidate at the **University of Oklahoma Health Sciences Center**, where I study the immune mechanisms contributing to kidney injury and disease progression in autosomal dominant polycystic kidney disease (ADPKD).
 
-## About Me <i class="bi bi-person-raised-hand"></i>
+My research focuses on understanding how immune cells and their interactions influence the progression of kidney disease, with particular interest in adaptive immunity, T- and B-cell biology, and inflammatory signaling.
 
+I am interested in bridging immunology and kidney biology to better understand the cellular mechanisms underlying tissue injury and progressive disease.
 
-**Name:** Morgan Yashchenko (yuh-SHEN-koh)<br>
-**Institution:** University of Oklahoma Health Campus<br>
-**Research Interests:** T cells and neutrophils in Polycystic Kidney Disease<br>
-**Email:** morgan-yashchenko@ou.edu<br>
-
-## My Research <i class="bi bi-beaker"></i>
-
-I'm interested in understanding how immune cells and inflammation promote rapidly progressing Polycystic Kidney Disease. Through this course, I've learned how to:
-
-<ul style="padding-left: 1rem; margin-left: 0;">
-  <li>Use R for data analysis</li>
-  <li>Create reproducible research workflows</li>
-  <li>Build websites to share my work</li>
-  <li>Manage my research projects with Git and GitHub</li>
-</ul>
-
-## This Website <i class="bi bi-globe"></i>
-
-This site showcases my research and projects. Check out my **Projects** page to see my final report and other work!
-
-As my research progresses, I'll continue adding:
-
-<ul style="padding-center: 1rem; margin-left: 0;">
-  <li>Publications</li>
-  <li>Conference posters</li>
-  <li>New analyses and projects</li>
-  <li>Achievements and awards</li>
-</ul>
 ---
 
-**Keep exploring!** Navigate using the menu above.
+## Research Interests
+
+My research interests center on the intersection of immunology, inflammation, and kidney disease.
+
+- **Adaptive immunity:** Understanding how T and B lymphocytes contribute to tissue injury and disease progression.
+- **B-cell biology and humoral immunity:** Investigating how B cells and antibody-mediated responses influence kidney pathology.
+- **Kidney injury and disease progression:** Exploring how acute kidney injury accelerates cystic disease progression in ADPKD.
+- **Immune cell interactions:** Understanding how immune populations communicate with one another and with resident kidney cells to influence disease outcomes.
+
+---
+
+## Research Focus
+
+### Immune mechanisms in injury-accelerated ADPKD
+
+Autosomal dominant polycystic kidney disease is a genetic disorder characterized by progressive kidney cyst formation and loss of renal function. Although the genetic basis of ADPKD is well established, the mechanisms that contribute to differences in disease progression remain incompletely understood.
+
+My research investigates how acute kidney injury influences cystic disease progression, with an emphasis on the contribution of immune responses to this process.
+
+I am particularly interested in understanding how adaptive immune populations, including T and B cells and their interactions with other immune cells, contribute to inflammatory signaling and progressive kidney pathology.
+
+---
+
+## Scientific Approach
+
+I use experimental models of kidney disease and injury to investigate immune-mediated mechanisms of pathology.
+
+My research experience includes:
+
+- Mouse models of polycystic kidney disease and acute kidney injury
+- Multicolor flow cytometry and immune cell phenotyping
+- Immunohistochemistry and immunofluorescence
+- Histological assessment of kidney injury, cystic disease, and fibrosis
+- Molecular and cellular approaches to studying inflammatory signaling
+- Data analysis and visualization using R
+
+I am also interested in reproducible research practices and computational approaches that help integrate experimental findings and generate new biological questions.
+
+---
+
+## Beyond the Bench
+
+I am passionate about developing as an independent scientist and contributing to a broader understanding of how immune responses influence organ injury and chronic disease.
+
+I value scientific collaboration, interdisciplinary research, and opportunities to connect fundamental immunology with clinically relevant questions in kidney disease.
+
+---
+
+## Explore My Work
+
+Explore the **Projects** page for selected research projects, data analyses, and scientific work.
+
+Additional sections of this website will highlight my publications, presentations, and academic accomplishments as my research career progresses.
+
+:::

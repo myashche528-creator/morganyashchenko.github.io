@@ -1,0 +1,12 @@
+# Excel files and temporary lock files
+*.xlsx
+*.xls
+~$*
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS system files
+.DS_Store

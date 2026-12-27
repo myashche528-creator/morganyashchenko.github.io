@@ -1,3 +1,4 @@
+
 project:
   type: website
   execute-dir: file
@@ -6,8 +7,13 @@ project:
 website:
   title: "My Research Profile"
   navbar:
+    background: "#49675A"
+    foreground: "#FAF9F5"
     search: false
     right:
+      - icon: file-earmark-person
+        text: "CV"
+        href: cv.qmd
       - icon: house-fill
         text: "Home"
         href: index.qmd
@@ -20,9 +26,9 @@ website:
 
 format:
   html:
-    theme: cosmo
-    toc: true
+    theme: flatly
     css: styles.css
+    toc: false
     code-fold: true
     footer: "© 2026 My Research Profile | Built with Quarto"
 

@@ -1,0 +1,105 @@
+---
+title: "cv"
+format: html
+---
+
+---
+title: "Curriculum Vitae"
+subtitle: "Morgan E. Yashchenko"
+---
+
+[Download Full CV (PDF)](CV/Morgan_Yashchenko_CV.pdf){.btn .btn-primary}
+
+## Research Profile
+
+I am a Ph.D. candidate in the Department of Microbiology & Immunology at the University of Oklahoma Health Sciences Center. My research investigates the immune mechanisms underlying kidney injury and disease progression in autosomal dominant polycystic kidney disease (ADPKD).
+
+My work focuses on understanding how innate and adaptive immune responses contribute to renal inflammation, fibrosis, and cystic disease progression, with current interests in B-cell biology and humoral immunity. My broader research interests include kidney immunology, inflammatory signaling, and the interactions between immune cells and renal tissue.
+
+## Education
+
+**University of Oklahoma Health Sciences Center**  
+Ph.D. Candidate, Microbiology & Immunology | August 2022–Present
+
+**University of Oklahoma**  
+B.S., Microbiology | 2017–2021
+
+**Oklahoma City Community College**  
+Certificate of Mastery, Biotechnology | 2016–2017  
+A.S., Biology | 2014–2016
+
+## Research Experience
+
+**Graduate Research Assistant / Ph.D. Candidate**  
+*Zimmerman Laboratory, University of Oklahoma Health Sciences Center*  
+November 2022–Present
+
+- Investigate immune-mediated mechanisms contributing to injury-accelerated progression of ADPKD.
+- Characterize innate and adaptive immune populations in experimental models of kidney injury and cystic kidney disease.
+- Investigate the contributions of cytokine signaling and lymphocyte-mediated immune responses to renal inflammation and disease progression.
+- Evaluate kidney injury, cystic disease severity, renal function, and fibrosis using immunological, histological, and molecular approaches.
+- Investigate the role of B cells and humoral immunity in kidney disease.
+
+**Graduate Research Assistant**  
+*Gorman Laboratory, Oklahoma Medical Research Foundation*  
+September 2022–October 2022
+
+**Graduate Research Assistant**  
+*Dalebroux Laboratory, University of Oklahoma Health Sciences Center*  
+August 2022–September 2022
+
+## Selected Publications
+
+1. Yashchenko, A., Bland, S. J., Song, C. J., Ahmed, U., Darby, I. G., Cordova, A. M., **Smith, M. E.**, et al. (2023). [Cx3cr1 controls kidney resident macrophage heterogeneity](https://doi.org/10.3389/fimmu.2023.1082078). *Frontiers in Immunology*.
+
+2. Maryam, B., **Smith, M. E.**, Miller, S. J., Natarajan, H., Zimmerman, K. A. (2024). [Macrophage ontogeny, phenotype, and function in ischemia reperfusion-induced injury and repair](https://doi.org/10.34067/KID.0000000000000376). *Kidney360*.  
+   *Co-first author.*
+
+3. Miller, S., Gonzalez, N. M., **Smith, M. E.**, Croyle, M. J., Yoder, B. K., Zimmerman, K. A. (2024). [T-cell expressed Ift88 is required for proper thymocyte differentiation in mice](https://doi.org/10.14814/phy2.70120). *Physiological Reports*.
+
+4. Miller, S. J., Zhong, H., Wu, W., Cordova, A. M., **Yashchenko, M. E.**, et al. (2026). [A cross model single-cell atlas reveals conserved involvement of osteopontin in polycystic kidney disease](https://doi.org/10.1172/jci.insight.207157). *JCI Insight*.
+
+## Selected Presentations
+
+**Oral Presentations**
+
+- Smith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2023). *The role of interferon-gamma in injury accelerated cystic kidney disease.* PKD Research Resource Consortium.
+- Smith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2025). *The role of interferon-gamma in injury accelerated cystic kidney disease.* OUHSC GREAT Symposium.
+- Smith, M. (2025). *Role of interferon-gamma in injury accelerated cystic kidney disease.* OUHSC Microbiology & Immunology Spring Student Seminar Symposium.
+
+**Poster Presentations**
+
+- Smith, M., Ahmed, K., Hopp, K., Zimmerman, K. (2023). *The role of interferon-gamma in injury accelerated cystic kidney disease.* ASN Kidney Week.
+- Smith, M., Hopp, K., Zimmerman, K. (2024). *Exploring the role of interferon-gamma in injury accelerated cystic kidney disease.* ASN Kidney Week.
+- Smith, M., Hopp, K., Zimmerman, K. (2025). *Interferon-gamma drives rapidly progressing cystic kidney disease.* ASN Kidney Week.
+- Yashchenko, M., Zimmerman, K. (2026). *IFNγ drives Th17 and Neutrophil Responses and Promotes Rapid Polycystic Kidney Disease Progression.* AAI Annual Meeting.
+
+## Funding and Awards
+
+- **2026–2028** — NIH/NIDDK F31 Predoctoral Fellowship.
+- **2025** — ASN Kidney STARS Award.
+- **2025** — ASN Kidney TREKS Award.
+- **2025** — Graduate College Dean’s Award for Translational Research.
+- **2025** — Joseph J. Ferretti Career Development Scholarship.
+- **2024** — ASN Kidney STARS Award.
+
+## Teaching and Professional Service
+
+- Guest Lecturer, SURP Program — How to Write an Abstract | 2025.
+- Guest Lecturer, OUHSC PREP Program — Flow Cytometry and FACS Sorting | 2025.
+- Teaching Assistant, Introduction to Microbiology Laboratory, University of Oklahoma | 2022.
+- Teaching Assistant, Cadaver Anatomy, Oklahoma City Community College | 2021.
+- Senior Biology Lab Assistant, Oklahoma City Community College | 2021–2022.
+- Professional Development Chair, Department of Microbiology & Immunology | 2024.
+- Student Representative, Department of Microbiology & Immunology | 2025.
+- Social Chair, Graduate Student Association | 2025.
+- Member, Research and Graduate Affairs Committee | 2026.
+- Judge, Summer Undergraduate Research Program Poster Competition | 2023, 2024, 2025, 2026.
+
+## Technical Skills
+
+- **Immunological techniques:** Flow cytometry, FACS sorting, immunofluorescence, ELISA.
+- **Animal research:** Mouse models, kidney injury models, mouse survival surgery.
+- **Histology and imaging:** OCT embedding, paraffin sectioning, cryosectioning of OCT-embedded tissue, hematoxylin and eosin (H&E) staining, Picrosirius Red staining, microscopy, image acquisition, and quantitative image analysis using ImageJ.
+- **Data analysis:** R, FlowJo, ImageJ, Graphpad Prism
+- **Molecular biology and transcriptomics** DNA and RNA extraction, polymerase chain reaction (PCR), quantitative PCR (qPCR), single-cell RNA sequencing dataset analysis and interpretation.

@@ -2,19 +2,15 @@
 title: "Projects"
 ---
 
-Here are my research projects and work:
-
-### Final Report
-
-My final project for CELL 6351 - Intro to Reproducible Data Analysis Using R.
-
-[**View Final Report** →](projects/final-report.qmd)
-
----
-
-### Interferon gamma
+### Interferon gamma's role in injury-accelerated PKD
 
 Interferon gamma inflammation drives rapidly progressing Polycystic Kidney Disease
 
-[**View Interferon gamma** →](projects/Interferon-gamma.qmd)
+[**View Interferon gamma's role...** →](projects/Interferon-gamma.qmd)
 
+
+### Injury does not accelerate in well-established cystic disease
+
+Development of immune checkpoint expression by resident myeloid cells near cystic epithelium prevents the inflammatory responses necessary to accelerate disease after kidney injury
+
+[**View Injury does not accelerate...** →](projects/Injury-does-not-accelerate.qmd)

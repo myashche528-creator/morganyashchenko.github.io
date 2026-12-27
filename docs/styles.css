@@ -1,80 +1,145 @@
-/* Custom styles for student research profile */
 
-/* Main content styling */
+/* ==========================================
+   LIGHT FOREST & IVORY ACADEMIC THEME
+========================================== */
+
+:root {
+  --forest: #49675A;
+  --forest-dark: #263F38;
+  --forest-light: #668575;
+  --sage: #A8B7A4;
+  --cream: #FAF9F5;
+  --warm-gray: #E9E5DA;
+  --charcoal: #303632;
+  --white: #FFFFFF;
+}
+
+/* GENERAL PAGE */
+
 body {
-  font-family: 'Arial', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: "Lato", sans-serif;
+  text-align: left;
 }
 
-/* Headings */
-h1, h2, h3 {
-  color: #a37487;
-  margin-top: 1.5em;
+#quarto-content,
+main,
+.content,
+.columnpage {
+  text-align: left !important;
 }
 
-/* Links */
+p, li {
+  text-align: left !important;
+  line-height: 1.75;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--forest-dark);
+  font-family: Georgia, serif;
+  text-align: left !important;
+}
+
+h1 {
+  font-size: 2.3rem;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 1.7rem;
+  border-bottom: 2px solid var(--sage);
+  padding-bottom: 8px;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+/* NAVIGATION BAR */
+
+#quarto-header .navbar {
+  background-color: var(--forest) !important;
+  border-bottom: 3px solid var(--sage);
+}
+
+#quarto-header .navbar-brand,
+#quarto-header .nav-link {
+  color: var(--cream) !important;
+}
+
+#quarto-header .navbar-brand:hover,
+#quarto-header .nav-link:hover {
+  color: var(--sage) !important;
+}
+
+#quarto-header .nav-link.active {
+  color: var(--white) !important;
+  font-weight: 600;
+}
+
+#quarto-header .navbar-toggler {
+  border-color: var(--sage) !important;
+}
+
+/* LINKS */
+
 a {
-  color: #853454;
+  color: var(--forest);
   text-decoration: none;
 }
 
 a:hover {
+  color: var(--forest-dark);
   text-decoration: underline;
-  color: #a37487;
 }
 
-/* Code blocks */
-code {
-  background-color: #e8d3dc;
-  padding: 0.2em 0.4em;
-  border-radius: 3px;
+/* BUTTONS */
+
+.btn-primary {
+  background-color: var(--forest);
+  border-color: var(--forest);
+  color: var(--white);
 }
 
-pre {
-  background-color: #e8d3dc;
-  padding: 1em;
-  border-radius: 5px;
-  overflow-x: auto;
+.btn-primary:hover {
+  background-color: var(--forest-dark);
+  border-color: var(--forest-dark);
 }
 
-/* Tables */
-table {
-  border-collapse: collapse;
-  width: 100%;
-  margin: 1em 0;
+/* CARDS */
+
+.card {
+  background-color: var(--white);
+  border: 1px solid var(--warm-gray);
+  border-top: 4px solid var(--forest);
+  border-radius: 8px;
 }
 
-table th,
-table td {
-  border: 1px solid #a37487;
-  padding: 0.75em;
-  text-align: left;
+/* PROFILE IMAGE */
+
+.about-image {
+  border-radius: 10px;
 }
 
-table th {
-  background-color: #f0c0d3;
-  font-weight: bold;
+/* FOOTER */
+
+.nav-footer {
+  background-color: var(--forest) !important;
+  color: var(--cream) !important;
+  border-top: 3px solid var(--sage);
 }
 
-table tr:hover {
-  background-color: #f0c0d3;
+.nav-footer a {
+  color: var(--cream) !important;
 }
 
-/* Blockquotes */
-blockquote {
-  border-left: 4px solid #a37487;
-  padding-left: 1em;
-  color: #a37487;
-  font-style: italic;
-  margin: 1em 0;
-}
+/* DIVIDERS */
 
-/* Tight list indentation for Quarto */
-.tight-list ul {
-  padding-left: 1.2rem !important;
-  margin-left: 0 !important;
-}
-
-.tight-list li {
-  padding-left: 0.2rem !important;
+hr {
+  border-color: var(--sage);
+  opacity: 0.7;
 }
