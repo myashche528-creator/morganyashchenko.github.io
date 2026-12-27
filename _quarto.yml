@@ -11,19 +11,24 @@ website:
     foreground: "#FAF9F5"
     search: false
     right:
-      - icon: file-earmark-person
-        text: "CV"
-        href: cv.qmd
       - icon: house-fill
         text: "Home"
         href: index.qmd
+      - icon: file-earmark-person
+        text: "CV"
+        href: cv.qmd
+      - icon: journal-text
+        text: "Publications"
+        href: publications.qmd
       - icon: briefcase-fill
         text: "Projects"
         href: projects.qmd
+      - icon: heart
+        text: "About me"
+        href: about.qmd
       - icon: github
         text: "GitHub"
         href: https://github.com
-
 format:
   html:
     theme: flatly

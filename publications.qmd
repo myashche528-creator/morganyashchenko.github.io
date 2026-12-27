@@ -1,0 +1,36 @@
+---
+title: "publications"
+format: html
+---
+
+---
+title: "Publications"
+subtitle: "Peer-reviewed research and scholarly contributions"
+---
+
+My research contributions include work in kidney immunology, macrophage biology, renal injury and repair, and polycystic kidney disease. Below is a selection of my peer-reviewed publications.
+
+## Research Articles
+
+1. Yashchenko, A., Bland, S. J., Song, C. J., Ahmed, U., Darby, I. G., Cordova, A. M., **Smith, M. E.**, et al. (2023). [Cx3cr1 controls kidney resident macrophage heterogeneity](https://doi.org/10.3389/fimmu.2023.1082078). *Frontiers in Immunology*. 
+
+2. Miller, S., Gonzalez, N. M., **Smith, M. E.**, Croyle, M. J., Yoder, B. K., Zimmerman, K. A. (2024). [T-cell expressed Ift88 is required for proper thymocyte differentiation in mice](https://doi.org/10.14814/phy2.70120). *Physiological Reports*.
+
+3. Miller, S. J., Zhong, H., Wu, W., Cordova, A. M., **Yashchenko, M. E.**, et al. (2026). [A cross model single-cell atlas reveals conserved involvement of osteopontin in polycystic kidney disease](https://doi.org/10.1172/jci.insight.207157). *JCI Insight*.
+
+## Review Articles
+
+1. Maryam, B., **Smith, M. E.**, Miller, S. J., Natarajan, H., Zimmerman, K. A. (2024). [Macrophage ontogeny, phenotype, and function in ischemia reperfusion-induced injury and repair](https://doi.org/10.34067/KID.0000000000000376). *Kidney360*. 
+
+   *Co-first author.*
+
+---
+
+## Research Interests
+
+My broader research interests include:
+
+- Immune regulation of kidney injury and repair.
+- Innate and adaptive immunity in renal disease.
+- B-cell biology and antibody-mediated immune responses.
+- Inflammatory signaling in polycystic kidney disease.
