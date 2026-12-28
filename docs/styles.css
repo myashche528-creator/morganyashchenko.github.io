@@ -92,6 +92,15 @@ h3 {
   visibility: visible !important;
 }
 
+/* DIAGNOSTIC: force About Me navbar link to remain visible */
+#quarto-header a[href="about.qmd"],
+#quarto-header a[href$="/about.html"],
+#quarto-header a[href$="about.html"] {
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #FAF9F5 !important;
+}
 
 /* LINKS */
 
