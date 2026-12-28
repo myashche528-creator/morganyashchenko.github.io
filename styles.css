@@ -59,6 +59,7 @@ h3 {
   font-size: 1.3rem;
 }
 
+
 /* NAVIGATION BAR */
 
 #quarto-header .navbar {
@@ -67,16 +68,18 @@ h3 {
 }
 
 #quarto-header .navbar-brand,
-#quarto-header .nav-link {
+#quarto-header .navbar-nav .nav-link {
   color: var(--cream) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 #quarto-header .navbar-brand:hover,
-#quarto-header .nav-link:hover {
+#quarto-header .navbar-nav .nav-link:hover {
   color: var(--sage) !important;
 }
 
-#quarto-header .nav-link.active {
+#quarto-header .navbar-nav .nav-link.active {
   color: var(--white) !important;
   font-weight: 600;
 }
@@ -84,6 +87,11 @@ h3 {
 #quarto-header .navbar-toggler {
   border-color: var(--sage) !important;
 }
+
+#quarto-header .navbar-collapse {
+  visibility: visible !important;
+}
+
 
 /* LINKS */
 
