@@ -23,7 +23,8 @@ website:
       - icon: briefcase-fill
         text: "Projects"
         href: projects.qmd
-      - text: "About"
+      - icon: heart-fill
+        text: "About me"
         href: about.qmd
       - icon: github
         text: "GitHub"
