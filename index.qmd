@@ -1,10 +1,9 @@
-
 ---
 title: "Morgan Yashchenko"
 toc: false
-image: "photo_of_self.JPG"
+image: "images/Home/asn.jpeg"
 about:
-  template: jolla
+  template: marquee
   links:
     - text: GitHub
       icon: github
