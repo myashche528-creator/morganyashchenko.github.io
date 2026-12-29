@@ -98,8 +98,8 @@ August 2022–September 2022
 
 ## Technical Skills
 
-- **Immunological techniques:** Flow cytometry, FACS sorting, immunofluorescence, ELISA.
-- **Animal research:** Mouse models, kidney injury models, mouse survival surgery.
+- **Immunological techniques:** Flow cytometry, FACS sorting, immunofluorescence, ELISA, adoptive transfer.
+- **Animal research:** Mouse models, kidney injury models, mouse survival surgery, mouse colony management.
 - **Histology and imaging:** OCT embedding, paraffin sectioning, cryosectioning of OCT-embedded tissue, hematoxylin and eosin (H&E) staining, Picrosirius Red staining, microscopy, image acquisition, and quantitative image analysis using ImageJ.
 - **Data analysis:** R, FlowJo, ImageJ, Graphpad Prism
 - **Molecular biology and transcriptomics** DNA and RNA extraction, polymerase chain reaction (PCR), quantitative PCR (qPCR), single-cell RNA sequencing dataset analysis and interpretation.

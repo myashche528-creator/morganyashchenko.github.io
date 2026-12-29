@@ -60,7 +60,7 @@
     "href": "cv.html#technical-skills",
     "title": "Curriculum Vitae",
     "section": "Technical Skills",
-    "text": "Technical Skills\n\nImmunological techniques: Flow cytometry, FACS sorting, immunofluorescence, ELISA.\nAnimal research: Mouse models, kidney injury models, mouse survival surgery.\nHistology and imaging: OCT embedding, paraffin sectioning, cryosectioning of OCT-embedded tissue, hematoxylin and eosin (H&E) staining, Picrosirius Red staining, microscopy, image acquisition, and quantitative image analysis using ImageJ.\nData analysis: R, FlowJo, ImageJ, Graphpad Prism\nMolecular biology and transcriptomics DNA and RNA extraction, polymerase chain reaction (PCR), quantitative PCR (qPCR), single-cell RNA sequencing dataset analysis and interpretation."
+    "text": "Technical Skills\n\nImmunological techniques: Flow cytometry, FACS sorting, immunofluorescence, ELISA, adoptive transfer.\nAnimal research: Mouse models, kidney injury models, mouse survival surgery, mouse colony management.\nHistology and imaging: OCT embedding, paraffin sectioning, cryosectioning of OCT-embedded tissue, hematoxylin and eosin (H&E) staining, Picrosirius Red staining, microscopy, image acquisition, and quantitative image analysis using ImageJ.\nData analysis: R, FlowJo, ImageJ, Graphpad Prism\nMolecular biology and transcriptomics DNA and RNA extraction, polymerase chain reaction (PCR), quantitative PCR (qPCR), single-cell RNA sequencing dataset analysis and interpretation."
   },
   {
     "objectID": "publications.html",
