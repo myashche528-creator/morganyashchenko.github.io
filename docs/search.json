@@ -200,7 +200,7 @@
     "href": "about.html",
     "title": "Beyond the Lab",
     "section": "",
-    "text": "When I’m not in the lab, I enjoy being creative, spending time with the people I care about, exploring new places, and finding different ways to stay active.\nI believe that some of the best parts of life happen outside of work, and I try to make time for the things that bring me happiness, inspiration, and a little adventure.\nMy family includes my husband, our son, a German Shepherd named Lola, and two cats, Allie and Juno. I think we all have a pretty good life!"
+    "text": "&lt;p class=\"section-eyebrow\"&gt;LIFE OUTSIDE THE LAB&lt;/p&gt;\n\n&lt;h1&gt;A little more about me.&lt;/h1&gt;\n\n&lt;p&gt;\n  While much of my time is spent studying kidney disease and\n  working in the lab, there is plenty more to life than science.\n  Outside of research, I enjoy exploring new places, spending\n  time outdoors, trying new foods, and making memories with\n  the people (and pets!) I love.\n&lt;/p&gt;\n\n\n&lt;img src=\"images/about/sutton_sunset.jpeg\"\n     alt=\"A favorite outdoor adventure\"&gt;"
   },
   {
     "objectID": "about.html#a-little-about-me",
@@ -222,5 +222,26 @@
     "title": "Beyond the Lab",
     "section": "A Few More Things About Me",
     "text": "A Few More Things About Me\n\nFavorite way to spend a weekend: Coffee and pastries out, browsing a bookstore, and taking a nature walk with my husband and son.\nSomething I’m currently learning: Ukrainian! My husband is from Ukraine, and I’ve been trying to learn the language whenever I can find the time.\nA place I love visiting: Myriad Botanical Gardens.\nA place I hope to visit: Austria.\nA dream adventure: Hiking the Tour du Mont Blanc with my family.\nSomething that always makes me happy: My little family."
+  },
+  {
+    "objectID": "about.html#out-in-the-world",
+    "href": "about.html#out-in-the-world",
+    "title": "Beyond the Lab",
+    "section": "Out in the world",
+    "text": "Out in the world\nMy husband and I love traveling and exploring the outdoors whenever we get the chance. Whether it’s hiking a new trail, camping under the stars, or discovering somewhere we’ve never been, we’re always looking forward to the next adventure."
+  },
+  {
+    "objectID": "about.html#good-food-good-company",
+    "href": "about.html#good-food-good-company",
+    "title": "Beyond the Lab",
+    "section": "Good food, good company",
+    "text": "Good food, good company\nMy husband and I are big foodies! We love trying new restaurants, discovering local favorites when we travel, and occasionally experimenting in the kitchen at home. For us, a great trip almost always includes great food."
+  },
+  {
+    "objectID": "about.html#the-home-team",
+    "href": "about.html#the-home-team",
+    "title": "Beyond the Lab",
+    "section": "The home team",
+    "text": "The home team\nOf course, no introduction would be complete without mentioning the four-legged members of our family. They make life a little more entertaining and home a little sweeter."
   }
 ]
