@@ -1,6 +1,5 @@
 ---
 title: "Beyond the Lab"
-subtitle: "A little about me"
 toc: false
 ---
 
@@ -9,7 +8,7 @@ toc: false
 <p class="section-eyebrow">LIFE OUTSIDE THE LAB</p>
 <h1>A little more about me.</h1>
 <p>
-While much of my time is spent studying kidney disease and working in the lab, there is plenty more to life than science. Outside of research, I enjoy exploring new places, spending time outdoors, trying new foods, and making memories with the people (and pets!) I love.
+While much of my time is spent studying kidney disease and working in the lab, there is plenty more to life than science. Outside of research, I'm happiest spending time with my husband and our little boy, exploring new places, getting outdoors, trying new foods, and finding time for the hobbies that make life fun. Life is busy, but we're always looking forward to our next adventure!
 </p>
 </div>
 <div class="about-intro-image">
@@ -56,17 +55,17 @@ always includes great food.
 
 <div class="food-gallery">
 <img src="images/about/fresh_maine_lobstah.jpeg" alt="A favorite meal">
-<img src="images/about/yummy.jpeg" alt="Restaurant discovery">
+<img src="images/about/italian_in_tulsa.jpeg" alt="italian food in tulsa OK">
 <img src="images/about/fresh_seafood_in_FL.jpeg" alt="Delicious food">
 <img src="images/about/tacos.JPG" alt="Favorite dish">
 <img src="images/about/ready_to_eat.jpg" alt="A memorable meal">
 <img src="images/about/choco_cherry_cake.jpeg" alt="Foodie adventure">
-<img src="images/about/cloufoutis.jpeg" alt="A memorable meal">
-<img src="images/about/italian_in_tulsa.jpeg" alt="A memorable meal">
-<img src="images/about/pizza.jpeg" alt="A memorable meal">
+<img src="images/about/cloufoutis.jpeg" alt="baking at home">
+<img src="images/about/pizza.jpeg" alt="pizza in NY">
+<img src="images/about/yummy.jpeg" alt="Restaurant discovery">
 </div>
 
-## The home team
+## Our furry friends
 
 Of course, no introduction would be complete without mentioning
 the four-legged members of our family. They make life a little
@@ -78,3 +77,11 @@ more entertaining and home a little sweeter.
 <img src="images/about/juno.jpeg" alt="Juno">
 <img src="images/about/allie.jpg" alt="Allie">
 </div>
+
+## A little bit of everything
+
+When I'm not in the lab, I enjoy keeping busy with a mix of hobbies. I love cooking and experimenting with new recipes, working in the garden when I can find the time, and getting to the gym whenever life allows. I also enjoy painting and arts and crafts, although those projects sometimes have to compete with a very full schedule!
+
+Some of my favorite days are spent camping, hiking, or kayaking with my husband and our son. We're always happiest when we have a little adventure planned.
+
+
