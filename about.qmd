@@ -5,26 +5,17 @@ toc: false
 ---
 
 <div class="about-intro">
-  <div class="about-intro-text">
-
-    <p class="section-eyebrow">LIFE OUTSIDE THE LAB</p>
-
-    <h1>A little more about me.</h1>
-
-    <p>
-      While much of my time is spent studying kidney disease and
-      working in the lab, there is plenty more to life than science.
-      Outside of research, I enjoy exploring new places, spending
-      time outdoors, trying new foods, and making memories with
-      the people (and pets!) I love.
-    </p>
-
-  </div>
-
-  <div class="about-intro-image">
-    <img src="images/about/sutton_sunset.jpeg"
-         alt="A favorite outdoor adventure">
-  </div>
+<div class="about-intro-text">
+<p class="section-eyebrow">LIFE OUTSIDE THE LAB</p>
+<h1>A little more about me.</h1>
+<p>
+While much of my time is spent studying kidney disease and working in the lab, there is plenty more to life than science. Outside of research, I enjoy exploring new places, spending time outdoors, trying new foods, and making memories with the people (and pets!) I love.
+</p>
+</div>
+<div class="about-intro-image">
+<img src="images/about/sutton_sunset.jpeg"
+alt="A favorite outdoor adventure">
+</div>
 </div>
 
 ## Out in the world
