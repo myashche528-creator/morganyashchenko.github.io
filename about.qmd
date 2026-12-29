@@ -13,7 +13,7 @@ While much of my time is spent studying kidney disease and working in the lab, t
 </p>
 </div>
 <div class="about-intro-image">
-<img src="images/about/sutton_sunset.jpeg"
+<img src="images/about/me.JPG"
 alt="A favorite outdoor adventure">
 </div>
 </div>
@@ -42,6 +42,7 @@ looking forward to the next adventure.
   <img src="images/about/Waimea_canyon.jpeg" alt="Waimea canyon Kauai HI">
   <img src="images/about/Santa_Elena.JPG" alt="Santa Elena Canyon at Big Bend National Park TX">
   <img src="images/about/hanalei.jpg" alt="Hanalei bay Kauai HI">
+  <img src="images/about/sutton_sunset.jpeg" alt="our favorite OK park">
 
 </div>
 
